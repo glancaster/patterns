@@ -9,3 +9,7 @@ edition = "2024"
 [[example]]
 name = "builder_simple"
 path = "examples/creational/builder/simple.rs"
+
+[[example]]
+name = "factory_method_simple"
+path = "examples/creational/factory_method/simple.rs"
