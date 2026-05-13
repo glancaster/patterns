@@ -1,3 +1,4 @@
+#![allow(unused)]
 // Simple Structure for Builder Pattern
 
 #[derive(Debug)]
