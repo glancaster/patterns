@@ -13,3 +13,7 @@ path = "examples/creational/builder/simple.rs"
 [[example]]
 name = "factory_method_simple"
 path = "examples/creational/factory_method/simple.rs"
+
+[[example]]
+name = "abstract_factory_simple"
+path = "examples/creational/abstract_factory/simple.rs"
